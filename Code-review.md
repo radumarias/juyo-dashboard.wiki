@@ -5,31 +5,36 @@ This is a code review by Claude Code `/pr-review-toolkit:review-pr` for an inter
 This assignment simulates a realistic slice of our product at Juyo Analytics. It focuses on Angular architecture, RxJS usage, data visualization, performance awareness, and UX clarity.
 Context
 You are building a simplified analytics dashboard similar to what commercial and finance leaders use daily. The dashboard consists of independent widgets fed by APIs and controlled by shared filters.
+
 Your Task
-·      Build a small Angular application with 2–3 dashboard widgets.
-·      Each widget must fetch data from a mocked API endpoint.
-·      At least one widget must use amCharts.
-·      Widgets must react to shared filters (e.g. date range).
+- Build a small Angular application with 2–3 dashboard widgets.
+- Each widget must fetch data from a mocked API endpoint.
+- At least one widget must use amCharts.
+- Widgets must react to shared filters (e.g. date range).
+
 Technical Requirements
-·      Angular (latest or last stable version).
-·      RxJS must be used for data flow and state handling.
-·      Avoid nested subscriptions.
-·      Use async pipe where appropriate.
-·      Proper loading, empty, and error states.
+- Angular (latest or last stable version).
+- RxJS must be used for data flow and state handling.
+- Avoid nested subscriptions.
+- Use async pipe where appropriate.
+- Proper loading, empty, and error states.
+
 Non-Functional Expectations
-·      Clean, modular folder structure.
-·      Readable, intentional code.
-·      Performance-conscious design.
+- Clean, modular folder structure.
+- Readable, intentional code.
+- Performance-conscious design.
+
 Deliverables
-·      Git repository or ZIP archive.
-·      README explaining architecture and decisions.
+- Git repository or ZIP archive.
+- README explaining architecture and decisions.
 Time Expectation
 Please spend no more than 6–8 hours. We value clarity and decisions over completeness.
+
 Evaluation Criteria
-·      RxJS fluency and correctness.
-·      Angular architecture quality.
-·      UI clarity and data storytelling.
-·      Performance and maintainability awareness.
+- RxJS fluency and correctness.
+- Angular architecture quality.
+- UI clarity and data storytelling.
+- Performance and maintainability awareness.
 
 # Code review
 
