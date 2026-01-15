@@ -38,6 +38,21 @@ Evaluation Criteria
 
 # Code review
 
+## Prompt used
+
+```
+this repo is an interview challenge for the next problem
+review this code as you were an interviewer, respect all code review patterns for a proffesional PR like it would be a prod code
+also pay attention on any security concerns and common coding patterns and cocepts like solit, kiss, yagni...
+respond like you would give this feedback for asses if you are to hire this guy or not, and also as a feedback for the creator of the repo to be a constructive critique, use this tone of language
+
+also check the website of the company hireing for this position and make sure this candidate is aligned with their mentality https://juyoanalytics.com/
+
+this is the problem statement, go crazy :)
+
+$ARGS_PROBLEM_STATEMENT_FROM_ABOVE$
+```
+
 ## 🎯 Juyo Analytics Dashboard Challenge
 
 ---
