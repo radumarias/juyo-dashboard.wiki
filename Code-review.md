@@ -38,7 +38,6 @@ Evaluation Criteria
 
 # Code review
 
-# Senior Front-End Developer Interview Assessment
 ## Juyo Analytics Dashboard Challenge
 
 ---
